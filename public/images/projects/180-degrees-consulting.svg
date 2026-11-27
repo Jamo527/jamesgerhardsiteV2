@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" style="--ink:#a5826e;--bright:#d8be9b;--soft:#3b2e29">
+  <defs>
+    <linearGradient id="field" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#4a382f"/><stop offset="1" stop-color="#191518"/>
+    </linearGradient>
+    <pattern id="grid" width="27" height="27" patternUnits="userSpaceOnUse">
+      <path d="M27 0H0V27" fill="none" stroke="#a5826e" stroke-opacity=".23"/>
+    </pattern>
+    <radialGradient id="fade"><stop offset=".3" stop-color="#191518" stop-opacity="0"/><stop offset="1" stop-color="#191518" stop-opacity=".38"/></radialGradient>
+  </defs>
+  <path fill="url(#field)" d="M0 0h960v540H0z"/>
+  <path fill="url(#grid)" d="M0 0h960v540H0z"/>
+  <g stroke-linecap="square" stroke-linejoin="bevel">
+    <path d="M102 389L655 162l234 173-540 150Z" fill="none" stroke="var(--ink)" stroke-width="2" opacity="1"/><g transform="translate(155 302) scale(1.04)"><path d="M0 51L80 0l90 51v92H0Z" fill="var(--soft)" stroke="var(--bright)" stroke-width="3" opacity="1"/><path d="M170 51l53 -30v92l-53 30M80 0l53 -29 90 50" fill="var(--soft)" stroke="var(--bright)" stroke-width="3" opacity="1"/><path d="M0 51h170M36 143V79h44v64m29 -63h35v35h-35z" fill="none" stroke="var(--ink)" stroke-width="2" opacity="1"/></g><g transform="translate(354 213) scale(0.95)"><path d="M0 51L80 0l90 51v92H0Z" fill="var(--soft)" stroke="var(--bright)" stroke-width="3" opacity="1"/><path d="M170 51l53 -30v92l-53 30M80 0l53 -29 90 50" fill="var(--soft)" stroke="var(--bright)" stroke-width="3" opacity="1"/><path d="M0 51h170M36 143V79h44v64m29 -63h35v35h-35z" fill="none" stroke="var(--ink)" stroke-width="2" opacity="1"/></g><g transform="translate(557 276) scale(1.05)"><path d="M0 51L80 0l90 51v92H0Z" fill="var(--soft)" stroke="var(--bright)" stroke-width="3" opacity="1"/><path d="M170 51l53 -30v92l-53 30M80 0l53 -29 90 50" fill="var(--soft)" stroke="var(--bright)" stroke-width="3" opacity="1"/><path d="M0 51h170M36 143V79h44v64m29 -63h35v35h-35z" fill="none" stroke="var(--ink)" stroke-width="2" opacity="1"/></g>
+  </g>
+  <path fill="url(#fade)" d="M0 0h960v540H0z"/>
+  <g font-family="monospace" font-size="12" letter-spacing="2" fill="#d8be9b" opacity=".7">
+    <text x="24" y="34">COMMUNITY HOUSING / STUDY</text>
+  </g>
+</svg>

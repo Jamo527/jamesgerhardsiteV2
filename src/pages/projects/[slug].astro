@@ -1,0 +1,26 @@
+---
+import { getCollection, type CollectionEntry } from 'astro:content';
+import CaseStudy from '../../components/CaseStudy.astro';
+import SiteLayout from '../../layouts/SiteLayout.astro';
+
+export async function getStaticPaths() {
+  return (await getCollection('projects')).map((project) => ({
+    params: { slug: project.id },
+    props: { project },
+  }));
+}
+
+interface Props {
+  project: CollectionEntry<'projects'>;
+}
+
+const { project } = Astro.props;
+const { title, description, cover, coverAlt, socialImage } = project.data;
+---
+
+<SiteLayout title={`${title} | James Gerhard`} {description} path={`/projects/${project.id}`} image={socialImage ?? cover} imageAlt={coverAlt} type="article">
+  <main class="project-page">
+    <a class="outline-link project-page__back" href="/#work"><span aria-hidden="true">←</span> My Work</a>
+    <CaseStudy {project} />
+  </main>
+</SiteLayout>

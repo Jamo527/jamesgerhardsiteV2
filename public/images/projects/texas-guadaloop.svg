@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" style="--ink:#679ca0;--bright:#b4d4c9;--soft:#1b353d">
+  <defs>
+    <linearGradient id="field" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#234349"/><stop offset="1" stop-color="#0a1b20"/>
+    </linearGradient>
+    <pattern id="grid" width="27" height="27" patternUnits="userSpaceOnUse">
+      <path d="M27 0H0V27" fill="none" stroke="#679ca0" stroke-opacity=".23"/>
+    </pattern>
+    <radialGradient id="fade"><stop offset=".3" stop-color="#0a1b20" stop-opacity="0"/><stop offset="1" stop-color="#0a1b20" stop-opacity=".38"/></radialGradient>
+  </defs>
+  <path fill="url(#field)" d="M0 0h960v540H0z"/>
+  <path fill="url(#grid)" d="M0 0h960v540H0z"/>
+  <g stroke-linecap="square" stroke-linejoin="bevel">
+    <path d="M118 403H853M130 428H837M189 402l-30 27m148 -27 -24 27m151 -27 -8 27m160 -27 9 27m157 -27 26 27" fill="none" stroke="var(--ink)" stroke-width="4" opacity="1"/><path d="M165 340C221 283 343 225 454 210c141 -20 237 -9 322 47l61 52c14 12 7 31 -12 34H166Z" fill="var(--soft)" stroke="var(--bright)" stroke-width="4" opacity="1"/><path d="M294 276c61 -26 119 -37 191 -42l-31 45H285m206 -2 28 -45c73 -1 123 7 169 32l20 13Z" fill="none" stroke="var(--bright)" stroke-width="2" opacity="1"/><path d="M168 327h639m-609 17v18h590v-18" fill="none" stroke="var(--ink)" stroke-width="3" opacity="1"/><path d="M442 210h24m-12 -12v24" fill="none" stroke="var(--bright)" stroke-width="1" opacity="1"/><ellipse cx="454" cy="210" rx="5" ry="5" fill="none" stroke="var(--ink)" stroke-width="2"/><path d="M764 257h24m-12 -12v24" fill="none" stroke="var(--bright)" stroke-width="1" opacity="1"/><ellipse cx="776" cy="257" rx="5" ry="5" fill="none" stroke="var(--ink)" stroke-width="2"/>
+  </g>
+  <path fill="url(#fade)" d="M0 0h960v540H0z"/>
+  <g font-family="monospace" font-size="12" letter-spacing="2" fill="#b4d4c9" opacity=".7">
+    <text x="24" y="34">HYPERLOOP / TEST POD</text>
+  </g>
+</svg>

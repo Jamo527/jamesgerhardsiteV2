@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" style="--ink:#679ca0;--bright:#b4d4c9;--soft:#1b353d">
+  <defs>
+    <linearGradient id="field" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#234349"/><stop offset="1" stop-color="#0a1b20"/>
+    </linearGradient>
+    <pattern id="grid" width="27" height="27" patternUnits="userSpaceOnUse">
+      <path d="M27 0H0V27" fill="none" stroke="#679ca0" stroke-opacity=".23"/>
+    </pattern>
+    <radialGradient id="fade"><stop offset=".3" stop-color="#0a1b20" stop-opacity="0"/><stop offset="1" stop-color="#0a1b20" stop-opacity=".38"/></radialGradient>
+  </defs>
+  <path fill="url(#field)" d="M0 0h960v540H0z"/>
+  <path fill="url(#grid)" d="M0 0h960v540H0z"/>
+  <g stroke-linecap="square" stroke-linejoin="bevel">
+    <path d="M45 425C272 467 335 418 465 308S736 113 916 150" fill="none" stroke="var(--ink)" stroke-width="4" opacity="1"/><path d="M45 397C272 439 335 390 465 280S736 85 916 122" fill="none" stroke="var(--ink)" stroke-width="4" opacity="1"/><path d="M45 313C272 355 335 306 465 196S736 1 916 38" fill="none" stroke="var(--ink)" stroke-width="4" opacity="1"/><path d="M45 283C272 325 335 276 465 166S736 -29 916 8" fill="none" stroke="var(--ink)" stroke-width="4" opacity="1"/><path d="M88 367h24m-12 -12v24" fill="none" stroke="var(--bright)" stroke-width="1" opacity="1"/><ellipse cx="100" cy="367" rx="5" ry="5" fill="none" stroke="var(--ink)" stroke-width="2"/><path d="M155 341h24m-12 -12v24" fill="none" stroke="var(--bright)" stroke-width="1" opacity="1"/><ellipse cx="167" cy="341" rx="5" ry="5" fill="none" stroke="var(--ink)" stroke-width="2"/><path d="M222 302h24m-12 -12v24" fill="none" stroke="var(--bright)" stroke-width="1" opacity="1"/><ellipse cx="234" cy="302" rx="5" ry="5" fill="none" stroke="var(--ink)" stroke-width="2"/><path d="M289 252h24m-12 -12v24" fill="none" stroke="var(--bright)" stroke-width="1" opacity="1"/><ellipse cx="301" cy="252" rx="5" ry="5" fill="none" stroke="var(--ink)" stroke-width="2"/><path d="M356 201h24m-12 -12v24" fill="none" stroke="var(--bright)" stroke-width="1" opacity="1"/><ellipse cx="368" cy="201" rx="5" ry="5" fill="none" stroke="var(--ink)" stroke-width="2"/><path d="M423 164h24m-12 -12v24" fill="none" stroke="var(--bright)" stroke-width="1" opacity="1"/><ellipse cx="435" cy="164" rx="5" ry="5" fill="none" stroke="var(--ink)" stroke-width="2"/><path d="M490 147h24m-12 -12v24" fill="none" stroke="var(--bright)" stroke-width="1" opacity="1"/><ellipse cx="502" cy="147" rx="5" ry="5" fill="none" stroke="var(--ink)" stroke-width="2"/><path d="M557 142h24m-12 -12v24" fill="none" stroke="var(--bright)" stroke-width="1" opacity="1"/><ellipse cx="569" cy="142" rx="5" ry="5" fill="none" stroke="var(--ink)" stroke-width="2"/><path d="M624 206h24m-12 -12v24" fill="none" stroke="var(--bright)" stroke-width="1" opacity="1"/><ellipse cx="636" cy="206" rx="5" ry="5" fill="none" stroke="var(--ink)" stroke-width="2"/><path d="M691 192h24m-12 -12v24" fill="none" stroke="var(--bright)" stroke-width="1" opacity="1"/><ellipse cx="703" cy="192" rx="5" ry="5" fill="none" stroke="var(--ink)" stroke-width="2"/><path d="M758 178h24m-12 -12v24" fill="none" stroke="var(--bright)" stroke-width="1" opacity="1"/><ellipse cx="770" cy="178" rx="5" ry="5" fill="none" stroke="var(--ink)" stroke-width="2"/><path d="M825 164h24m-12 -12v24" fill="none" stroke="var(--bright)" stroke-width="1" opacity="1"/><ellipse cx="837" cy="164" rx="5" ry="5" fill="none" stroke="var(--ink)" stroke-width="2"/>
+  </g>
+  <path fill="url(#fade)" d="M0 0h960v540H0z"/>
+  <g font-family="monospace" font-size="12" letter-spacing="2" fill="#b4d4c9" opacity=".7">
+    <text x="24" y="34">RAIL ALIGNMENT / PLAN</text>
+  </g>
+</svg>

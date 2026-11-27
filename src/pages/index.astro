@@ -1,0 +1,21 @@
+---
+import { getCollection } from 'astro:content';
+import SiteLayout from '../layouts/SiteLayout.astro';
+import Hero from '../components/Hero.astro';
+import WorkGrid from '../components/WorkGrid.astro';
+
+const projects = (await getCollection('projects')).sort((a, b) => a.data.index - b.data.index);
+---
+
+<SiteLayout
+  title="James Gerhard | Engineering & Writing"
+  description="James Gerhard is a Mechanical Engineering and Plan II Honors student at UT Austin working across energy hardware, nuclear fusion, and infrastructure."
+  path="/"
+  image="/images/hero/structure-social.png"
+  imageAlt="Illustrated blueprint of a steel structure"
+>
+  <main>
+    <Hero />
+    <WorkGrid {projects} />
+  </main>
+</SiteLayout>
