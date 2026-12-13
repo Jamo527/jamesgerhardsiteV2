@@ -73,7 +73,7 @@ button, a { -webkit-tap-highlight-color: transparent; }
   width: 7px;
   border-top: 1px solid var(--accent);
 }
-.hero__list em { color: var(--text); }
+.hero__list a { color: var(--accent); text-underline-offset: 0.18em; }
 .hero__intro > .outline-link { margin-top: 22px; }
 
 .outline-link {
